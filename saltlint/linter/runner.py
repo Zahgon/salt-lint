@@ -32,12 +32,7 @@ class Runner(object):
         self.checked_files = checked_files
 
     def _update_exclude_paths(self, exclude_paths):
-        if exclude_paths:
-            # These will be (potentially) relative paths
-            paths = [path.strip() for path in exclude_paths]
-            self.exclude_paths = paths + [os.path.abspath(path) for path in paths]
-        else:
-            self.exclude_paths = []
+        pass
 
     def is_excluded(self, file_path):
         # Any will short-circuit as soon as something returns True, but will

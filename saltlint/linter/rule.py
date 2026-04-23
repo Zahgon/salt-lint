@@ -26,11 +26,11 @@ class Rule(object):
         return self.id + ": " + self.shortdesc
 
     def verbose(self):
-        return self.id + ": " + self.shortdesc + "\n " + self.description
+        pass
 
     @staticmethod
     def unjinja(text):
-        return re.sub(r"{{[^}]*}}", "JINJA_VAR", text)
+        pass
 
     def is_valid_language(self, file):
         """
@@ -138,19 +138,15 @@ class DeprecationRule(Rule):
 
     @property
     def shortdesc(self):
-        return "State '{}' is deprecated since SaltStack version '{}'".format(
-            self.state, self.deprecated_since
-        )
+        pass
 
     @property
     def description(self):
-        return self.shortdesc
+        pass
 
     @property
     def regex(self):
-        return re.compile(
-            r"^\s{2}" + self.state.replace(".", r"\.") + "(?=:|$)"
-        )
+        pass
 
     def match(self, file, line):
         return self.regex.search(line)

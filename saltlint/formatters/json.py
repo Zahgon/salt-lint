@@ -16,11 +16,4 @@ class JsonFormatter(BaseFormatter):
         print(json.dumps(items))
 
     def format(self, problem):
-        return {
-            'id': problem.rule.id,
-            'message': problem.message,
-            'filename': problem.filename,
-            'linenumber': problem.linenumber,
-            'line': problem.line,
-            'severity': problem.rule.severity,
-        }
+        pass

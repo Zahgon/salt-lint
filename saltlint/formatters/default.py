@@ -10,17 +10,4 @@ from saltlint.formatters.base import BaseFormatter
 class Formatter(BaseFormatter):
 
     def format(self, problem):
-        formatstr = "{0} {1}\n{2}:{3}\n{4}\n"
-
-        color = self.get_colors(self.colored)
-        return formatstr.format(
-            '{0}[{1}]{2}'.format(color['RED'], problem.rule.id,
-                                 color['ENDC']),
-            '{0}{1}{2}'.format(color['LIGHT_RED'], problem.message,
-                               color['ENDC']),
-            '{0}{1}{2}'.format(color['BLUE'], problem.filename,
-                               color['ENDC']),
-            '{0}{1}{2}'.format(color['CYAN'], str(problem.linenumber),
-                               color['ENDC']),
-            '{0}{1}{2}'.format(color['MAGENTA'], problem.line, color['ENDC'])
-        )
+        pass
